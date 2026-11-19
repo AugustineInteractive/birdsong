@@ -2,6 +2,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/WyldVeil/birdsong)](https://github.com/WyldVeil/birdsong/releases/latest)
 [![CI](https://github.com/WyldVeil/birdsong/actions/workflows/ci.yml/badge.svg)](https://github.com/WyldVeil/birdsong/actions/workflows/ci.yml)
+[![Found it useful? Buy me a coffee](https://img.shields.io/badge/Found_it_useful%3F-Buy_me_a_coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/wyldveil)
 
 **A 24/7 bird sound identifier with a live web page.** Plug a microphone into
 your computer, point it at a window or the garden, and Birdsong listens around

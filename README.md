@@ -546,7 +546,12 @@ python -m venv .venv
 
 ## Credits and licences
 
-- **Birdsong code:** MIT licence (see [LICENSE](LICENSE)).
+- **Birdsong code:** copyright 2026 WyldVeil (https://github.com/WyldVeil/birdsong),
+  under the [PolyForm Noncommercial License 1.0.0](LICENSE): free for
+  non-commercial use, change and sharing, keeping the licence and this notice
+  with every copy; any commercial use needs the copyright holder's permission
+  (ask through the GitHub page). The source code is public, but this is a
+  non-commercial licence, not an open-source one.
 - **BirdNET** model by the K. Lisa Yang Center for Conservation Bioacoustics at
   the Cornell Lab of Ornithology and Chemnitz University of Technology,
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). It

@@ -1,9 +1,9 @@
 [project]
 name = "birdsong"
-version = "1.6.1"
+version = "1.6.2"
 description = "A 24/7 bird sound identifier (BirdNET) with a live web page, for Windows, Linux, macOS and Raspberry Pi"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "PolyForm-Noncommercial-1.0.0" }
 requires-python = ">=3.10,<3.14"
 dependencies = [
     "numpy>=1.24",

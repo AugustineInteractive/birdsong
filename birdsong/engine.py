@@ -57,7 +57,7 @@ NON_SPECIES = frozenset([
     "Human vocal", "Human whistle", "Noise", "Power tools", "Siren",
 ])
 
-USER_AGENT = "Birdsong/1.0 (+https://github.com/WyldVeil/birdsong)"
+USER_AGENT = "Birdsong/1.0 (+https://github.com/AugustineInteractive/birdsong)"
 
 log = logging.getLogger("birdsong.engine")
 

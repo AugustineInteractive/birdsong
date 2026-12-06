@@ -1,7 +1,7 @@
 # Birdsong
 
-[![Latest release](https://img.shields.io/github/v/release/WyldVeil/birdsong)](https://github.com/WyldVeil/birdsong/releases/latest)
-[![CI](https://github.com/WyldVeil/birdsong/actions/workflows/ci.yml/badge.svg)](https://github.com/WyldVeil/birdsong/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/AugustineInteractive/birdsong)](https://github.com/AugustineInteractive/birdsong/releases/latest)
+[![CI](https://github.com/AugustineInteractive/birdsong/actions/workflows/ci.yml/badge.svg)](https://github.com/AugustineInteractive/birdsong/actions/workflows/ci.yml)
 [![Found it useful? Buy me a coffee](https://img.shields.io/badge/Found_it_useful%3F-Buy_me_a_coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/wyldveil)
 
 **A 24/7 bird sound identifier with a live web page.** Plug a microphone into
@@ -68,7 +68,7 @@ double-click; no Python install, no admin rights, no account, no cloud.
 
 ### Easiest: download a release
 
-Go to **[Releases](https://github.com/WyldVeil/birdsong/releases/latest)** and
+Go to **[Releases](https://github.com/AugustineInteractive/birdsong/releases/latest)** and
 download the zip for your computer. Each one contains everything: its own
 Python, the libraries and the BirdNET model. There's nothing to install and
 nothing more to download.
@@ -90,7 +90,7 @@ Run anyway**. Mac: allow microphone access for Terminal when asked.*
 ### From source (git)
 
 ```sh
-git clone https://github.com/WyldVeil/birdsong.git
+git clone https://github.com/AugustineInteractive/birdsong.git
 cd birdsong
 ./run.sh          # Windows: run.bat
 ```
@@ -546,7 +546,7 @@ python -m venv .venv
 
 ## Credits and licences
 
-- **Birdsong code:** copyright 2026 WyldVeil (https://github.com/WyldVeil/birdsong),
+- **Birdsong code:** copyright 2026 Augustine Interactive (https://github.com/AugustineInteractive/birdsong),
   under the [PolyForm Noncommercial License 1.0.0](LICENSE): free for
   non-commercial use, change and sharing, keeping the licence and this notice
   with every copy; any commercial use needs the copyright holder's permission

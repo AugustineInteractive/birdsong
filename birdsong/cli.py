@@ -81,7 +81,7 @@ def page_urls(cfg: dict) -> list:
 
 def geocode(q: str):
     url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode({"q": q, "format": "json", "limit": 1})
-    req = urllib.request.Request(url, headers={"User-Agent": "Birdsong-setup/1.0 (+https://github.com/WyldVeil/birdsong)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Birdsong-setup/1.0 (+https://github.com/AugustineInteractive/birdsong)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         res = json.load(r)
     if not res:
